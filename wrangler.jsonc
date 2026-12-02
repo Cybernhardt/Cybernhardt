@@ -1,0 +1,11 @@
+{
+  "name": "strasbourgwedding",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "kv_namespaces": [
+    {
+      "binding": "WEDDING_KV",
+      "id": "<f05998ae8cfc440fa5e3e4903908a23f>"
+    }
+  ]
+}
